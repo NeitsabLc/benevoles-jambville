@@ -166,3 +166,4 @@
 * **ci:** joindre le service DinD pendant les smoke tests ([41d42db](https://github.com/NeitsabLc/benevoles-jambville/commit/41d42db6c1affa1ce6c0eb78664e76f88d6cea07))
 * **ci:** partager les fichiers temporaires avec DinD ([289ebec](https://github.com/NeitsabLc/benevoles-jambville/commit/289ebecc26e6cbaa98dd7a4de31bc4a5aef66089))
 * **ci:** utiliser un hôte HTTP autorisé dans les smoke tests ([cd47ed9](https://github.com/NeitsabLc/benevoles-jambville/commit/cd47ed9f00ad0fd06ba271b17e36fd4f71a9bb01))
+
