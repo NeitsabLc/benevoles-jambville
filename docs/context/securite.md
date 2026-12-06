@@ -117,6 +117,7 @@
 | `/connexion` | Oui | Limitation : 5 tentatives / 15 min ; CSRF |
 | `/premiere-connexion/{token}` | Oui | Jeton aléatoire limité à sept jours |
 | `/conditions-utilisation`, `/politique-confidentialite` | Oui | Pages statiques |
+| `/health` | Oui | Sonde de santé : `ok` (200) ou `indisponible` (503), sans session ni détail ; vérifie la base (`SELECT 1`) |
 | Toutes les autres routes | Non | `IS_AUTHENTICATED_FULLY` + rôle + contrôle par propriétaire |
 
 ## 04 Contrôles bloquants
