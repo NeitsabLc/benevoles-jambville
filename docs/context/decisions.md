@@ -19,7 +19,7 @@
 | 2026-10-22 | Les détails privés de production appartiennent au projet Infra Homelab | Dépôt public |
 | 2026-10-28 | Pas de double authentification locale, par exception à la règle commune ; l'authentification basculera à terme sur le SSO SGDF | Éviter un second mécanisme appelé à disparaître |
 | 2026-10-28 | Code, tables et colonnes en français, par exception à la règle commune (code en anglais) | Vocabulaire métier SGDF entièrement français |
-| 2026-11-03 | Images PHP, nginx, PostgreSQL et Liquibase : paquets système rafraîchis via l'argument `OS_PACKAGE_REFRESH` à chaque correction de sécurité | Une image épinglée par digest n'embarque pas les correctifs Debian ou Alpine publiés après |
+| 2026-12-06 | Images PHP, nginx, PostgreSQL et Liquibase : paquets système rafraîchis via l'argument `OS_PACKAGE_REFRESH`, daté du jour par la CI et la publication (le cache de construction ne rejoue plus une ancienne mise à jour) | Une image épinglée par digest n'embarque pas les correctifs Debian ou Alpine publiés après |
 | 2026-11-28 | Contrôle `garde-auteur` sur chaque PR vers `main` : seuls passent le propriétaire (sans commit ni poussée d'une App) et Dependabot sur ses fichiers ; actions et images après relance par le propriétaire ; toute la logique reste dans le YAML du workflow, qui ne récupère aucun code | Une PR n'est fusionnable que si son origine est établie ; un script ou une action du dépôt ferait dépendre le contrôle de fichiers qu'il contrôle |
 
 ## 02 Leçons apprises
