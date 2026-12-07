@@ -1,5 +1,12 @@
 # Historique des versions
 
+## [1.8.0](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.7.4...v1.8.0) (2026-12-06)
+
+
+### Fonctionnalités
+
+* **sante:** route /health publique et healthcheck nginx associé ([#145](https://github.com/NeitsabLc/benevoles-jambville/issues/145)) ([6a07fae](https://github.com/NeitsabLc/benevoles-jambville/commit/6a07faeb23ccd352b1711b7e15ca73d75b2028a9))
+
 ## [1.7.4](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.7.3...v1.7.4) (2026-12-06)
 
 
