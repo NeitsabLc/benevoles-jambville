@@ -6,6 +6,9 @@ security:
         dev:
             pattern: ^/(_profiler|_wdt|assets)/
             security: false
+        sante:
+            pattern: ^/health$
+            security: false
         main:
             lazy: true
             provider: utilisateurs
