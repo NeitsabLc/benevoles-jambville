@@ -1,5 +1,12 @@
 # Historique des versions
 
+## [1.8.1](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.0...v1.8.1) (2026-12-08)
+
+
+### Corrections
+
+* **ci:** installer les navigateurs de test depuis le paquet Playwright verrouillé ([#179](https://github.com/NeitsabLc/benevoles-jambville/issues/179)) ([384bd82](https://github.com/NeitsabLc/benevoles-jambville/commit/384bd82f9367d47125713871ca153003ec3438af))
+
 ## [1.8.0](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.7.4...v1.8.0) (2026-12-06)
 
 
