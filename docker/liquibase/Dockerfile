@@ -13,12 +13,12 @@ USER root
 RUN test -n "$OS_PACKAGE_REFRESH" \
     && apt-get update \
     && apt-get upgrade --yes --no-install-recommends \
-    && rm -rf /var/lib/apt/lists/* \
-    && curl --fail --silent --show-error --location \
-        --output /liquibase/lib/postgresql.jar \
-        "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/${PGJDBC_VERSION}/postgresql-${PGJDBC_VERSION}.jar" \
-    && echo "${PGJDBC_SHA256}  /liquibase/lib/postgresql.jar" | sha256sum --check --strict \
-    && rm -f /liquibase/bin/lpm
+    && rm -rf /var/lib/apt/lists/* /liquibase/bin/lpm
+
+# Source officielle du pilote, vérifiée par empreinte : Maven Central limite les runners de CI (429).
+ADD --checksum=sha256:${PGJDBC_SHA256} --chown=liquibase:liquibase \
+    https://jdbc.postgresql.org/download/postgresql-${PGJDBC_VERSION}.jar \
+    /liquibase/lib/postgresql.jar
 
 COPY --chown=liquibase:liquibase database/changelog /liquibase/changelog
 
