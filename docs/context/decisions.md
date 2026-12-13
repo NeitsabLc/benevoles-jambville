@@ -29,6 +29,7 @@
 
 | Ce qui a cassé | Correction | Règle retenue |
 |---|---|---|
+| La CI échouait au téléchargement du pilote PostgreSQL depuis Maven Central (429 puis 404 sur les runners, 13/12) | Pilote pris sur `jdbc.postgresql.org` par `ADD --checksum`, comme Campement et Scout Market | Tout fichier téléchargé à la construction vient de sa source officielle et est vérifié par empreinte (`ADD --checksum`) |
 | Les migrations Liquibase n'étaient pas embarquées dans l'image (#59) | Ajout des changelogs à l'image Liquibase | Le test de l'image par digest applique les migrations avant toute promotion |
 | Purges et sauvegardes lancées comme services permanents (#46, #49) | Exécution en tâche ponctuelle | Toute tâche planifiée est ponctuelle et rend un code de sortie contrôlé |
 | Image PHP vulnérable (CVE PHP 8.4, #75) | Image épinglée par digest, refus des versions vulnérables en CI | La CI refuse une image PHP antérieure à la version corrigée |
