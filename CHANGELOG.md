@@ -1,5 +1,21 @@
 # Historique des versions
 
+## [1.8.1](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.0...v1.8.1) (2026-12-16)
+
+
+### Corrections
+
+* **ci:** installer les navigateurs de test depuis le paquet Playwright verrouillé ([#179](https://github.com/NeitsabLc/benevoles-jambville/issues/179)) ([384bd82](https://github.com/NeitsabLc/benevoles-jambville/commit/384bd82f9367d47125713871ca153003ec3438af))
+* **ci:** monter Playwright en 1.65.2 et regrouper les outils de qualité Composer ([#184](https://github.com/NeitsabLc/benevoles-jambville/issues/184)) ([7a412a6](https://github.com/NeitsabLc/benevoles-jambville/commit/7a412a6c72e80269b4e102f33d4f49b6f949e779))
+* **ci:** rétablir l'image Playwright lue par le testeur de recette ([#181](https://github.com/NeitsabLc/benevoles-jambville/issues/181)) ([974d383](https://github.com/NeitsabLc/benevoles-jambville/commit/974d383a9c070f9d6d8d535e60b52837b7a77a0e))
+* **deps:** garder Symfony dans la série 8.1 et monter ses correctifs ([#188](https://github.com/NeitsabLc/benevoles-jambville/issues/188)) ([687ed10](https://github.com/NeitsabLc/benevoles-jambville/commit/687ed1051be4d958d6cb0c9391f027fac8e74118))
+* **liquibase:** prendre le pilote PostgreSQL sur sa source officielle ([#182](https://github.com/NeitsabLc/benevoles-jambville/issues/182)) ([8101d35](https://github.com/NeitsabLc/benevoles-jambville/commit/8101d35812bd5ee86771dc706dca5d7486c57f84))
+
+
+### Dépendances
+
+* **deps:** bump the actions-github group across 1 directory with 4 updates ([#183](https://github.com/NeitsabLc/benevoles-jambville/issues/183)) ([75e1859](https://github.com/NeitsabLc/benevoles-jambville/commit/75e1859febef771a41d329740a6fddc62b4b6fe8))
+
 ## [1.8.0](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.7.4...v1.8.0) (2026-12-06)
 
 
