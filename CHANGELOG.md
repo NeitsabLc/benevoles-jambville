@@ -1,5 +1,12 @@
 # Historique des versions
 
+## [1.8.2](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.1...v1.8.2) (2026-12-17)
+
+
+### Corrections
+
+* **deps:** PHP 8.4.29 ([#191](https://github.com/NeitsabLc/benevoles-jambville/issues/191)) ([22539df](https://github.com/NeitsabLc/benevoles-jambville/commit/22539df1f7a6f6704974a96eb6f23917d8093e64))
+
 ## [1.8.1](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.0...v1.8.1) (2026-12-16)
 
 
