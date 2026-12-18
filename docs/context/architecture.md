@@ -38,7 +38,7 @@ Service backup      : sauvegardes chiffrées, conservées sept jours
 | Base | `make db-validate`, `make db-status`, `make db-sql`, `make db-update`, `make db-dev-update`, `make db-shell` |
 | Rôles PostgreSQL | `make db-prepare-roles`, `make db-verify-role-switch` ; `db-sync-role-passwords` et `db-finalize-role-hardening` sur accord |
 | Qualité | `make style`, `make style-fix`, `make analyse-statique` |
-| Tests | `make test`, `make test-db-reset`, `make test-accessibility`, `make test-e2e`, `make test-browser` |
+| Tests | `make test`, `make test-db-reset`, `make test-accessibility`, `make test-e2e`, `make test-browser`, `make test-recette` |
 | Assets | `make assets-compile` |
 | Livraison | `make prod-config`, `make release-config`, `make release-verify`, `make release-db-status` |
 | Exploitation | `make backup-now`, `make backup-restore-test`, `make maintenance-now` |
@@ -110,6 +110,7 @@ benevole-jambville/
 | Cloisonnement | PHPUnit (tests fonctionnels) | `make test` | L'accès aux données change |
 | Accessibilité | Playwright + Axe | `make test-accessibility` | L'interface change |
 | Parcours | Playwright (Chromium, Firefox, mobile) | `make test-e2e` | Un parcours change |
+| Parcours sur la recette déployée | Playwright (`tests/recette/`) | `make test-recette` | Avant une promotion en production |
 
 ## 09 Flux et frontières de sécurité
 

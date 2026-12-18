@@ -107,4 +107,4 @@ recréer (Release Please recrée la sienne).
 - Variables obligatoires, sans valeur par défaut : `RECETTE_URL`, `RECETTE_EMAIL`, `RECETTE_MOT_DE_PASSE`. L'URL doit être en HTTPS et son nom d'hôte contenir `recette` ; la suite refuse aussi de démarrer si `CI` est défini.
 - Compte de contrôle, secrets et lancement sans saisie : documentation privée du dépôt de déploiement (`RECETTE.md`).
 - Le compte de contrôle est dédié (rôle BENEVOLE), créé à la main en recette, jamais via `changelog/dev`.
-- Lancée par `verificateur` en mode recette (`make test-recette`, une fois le déploiement automatique en recette terminé) avant une promotion ; jamais en production, jamais en CI, hors `test:browser`.
+- Lancée par `controleur` en mode recette (`make test-recette`, une fois le déploiement automatique en recette terminé) avant une promotion ; jamais en production, jamais en CI, hors `test:browser`.
