@@ -1,5 +1,17 @@
 # Historique des versions
 
+## [1.8.3](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.2...v1.8.3) (2026-12-18)
+
+
+### Dépendances
+
+* **deps:** bump symfony/stimulus-bundle ([#189](https://github.com/NeitsabLc/benevoles-jambville/issues/189)) ([af0f362](https://github.com/NeitsabLc/benevoles-jambville/commit/af0f3625950f668f24bb19471e1b388c3bde2ccc))
+
+
+### Documentation
+
+* agent de contrôle de recette, cible test-recette et contrôles exigés ([#193](https://github.com/NeitsabLc/benevoles-jambville/issues/193)) ([357a29f](https://github.com/NeitsabLc/benevoles-jambville/commit/357a29f147e9ccb310eaca48ad4608daf5b85a3d))
+
 ## [1.8.2](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.1...v1.8.2) (2026-12-17)
 
 
