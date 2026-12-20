@@ -1,5 +1,19 @@
 # Historique des versions
 
+## [1.8.3](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.2...v1.8.3) (2026-12-20)
+
+
+### Dépendances
+
+* **deps-dev:** bump the outils-qualite group across 1 directory with 5 updates ([#186](https://github.com/NeitsabLc/benevoles-jambville/issues/186)) ([a9d8b38](https://github.com/NeitsabLc/benevoles-jambville/commit/a9d8b38d7b9fcf915ebbd96f4a3770ff57bc8621))
+* **deps:** bump doctrine/doctrine-bundle from 3.3.4 to 3.4.2 in /app ([#187](https://github.com/NeitsabLc/benevoles-jambville/issues/187)) ([348c025](https://github.com/NeitsabLc/benevoles-jambville/commit/348c0255585f66b0b026c9af4676aefc9b8f645d))
+* **deps:** bump symfony/stimulus-bundle ([#189](https://github.com/NeitsabLc/benevoles-jambville/issues/189)) ([af0f362](https://github.com/NeitsabLc/benevoles-jambville/commit/af0f3625950f668f24bb19471e1b388c3bde2ccc))
+
+
+### Documentation
+
+* agent de contrôle de recette, cible test-recette et contrôles exigés ([#193](https://github.com/NeitsabLc/benevoles-jambville/issues/193)) ([357a29f](https://github.com/NeitsabLc/benevoles-jambville/commit/357a29f147e9ccb310eaca48ad4608daf5b85a3d))
+
 ## [1.8.2](https://github.com/NeitsabLc/benevoles-jambville/compare/v1.8.1...v1.8.2) (2026-12-17)
 
 
